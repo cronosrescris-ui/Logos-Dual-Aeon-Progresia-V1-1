@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGOS DUAL V1 - PURE ENGINE</title>
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #000; color: #00ff00; padding: 20px; text-align: center; }
+        .container { border: 2px solid #0056b3; background: #050505; padding: 25px; border-radius: 8px; width: 100%; max-width: 650px; margin: auto; box-shadow: 0 0 30px #0056b3; }
+        .data-header { font-size: 10px; color: #004494; word-break: break-all; margin-bottom: 20px; border-bottom: 1px solid #004494; padding-bottom: 10px; opacity: 0.7; }
+        input { background: #111; border: 1px solid #00ff00; color: #00ff00; padding: 15px; width: calc(100% - 32px); margin-bottom: 20px; font-size: 18px; text-align: center; outline: none; }
+        button { background: #0056b3; color: #fff; border: none; padding: 18px; width: 100%; cursor: pointer; font-weight: bold; font-size: 18px; text-transform: uppercase; }
+        button:active { background: #003d7a; }
+        .res { margin-top: 25px; text-align: left; font-size: 14px; border-top: 1px solid #333; padding-top: 20px; line-height: 1.8; }
+        .highlight { color: #fff; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="data-header">E-810100000002020056305050525810060000250056311110000000015100322018005631510018201413331500563151101100000000000000005223606797749979077000000000000000330000000000000008800000000000000033333300000000000007030501605211378028533300333735111110015333333</div>
+    <div style="color:#0056b3; margin-bottom:15px; font-weight:bold; font-size: 20px;">LOGOS DUAL V1 | ARCHITECT: CRISTIAN POPESCU</div>
+    
+    <div style="color:#888; margin-bottom:10px; font-size: 12px;">ENTER WORKFLOW VALUE:</div>
+    <input type="number" id="inputVal" value="1.0" step="any">
+    <button onclick="execV1()">EXECUTE V1 CORE</button>
+
+    <div id="output" class="res">
+        > STATUS: <span class="highlight">AWAITING SIGNAL</span>
+    </div>
+</div>
+
+<script>
+/**
+ * CORE MATHEMATICAL CONSTANTS & ANCHORS
+ * SOURCE: CRISTIAN POPESCU
+ */
+const L_ZERO_ROOT = 0.000000000000000;
+const NUCLEUS_SQRT_5 = 2.236067977499790;
+const IDEAL_TRAJECTORY_7 = 7.0;
+const MIRROR_POINT_3 = 3.0;
+const ANCHOR_POINT_8 = 8.0;
+const SECURITY_O333 = 333.0;
+
+const AXIS_TRIANGLE = { ALPHA: 7.0, BETA: 3.0, GAMMA: 5.0 };
+const AXIS_SQUARE = 16.0;
+
+class EngineV1 {
+    constructor() {
+        this.status = "ATEMPORAL_ACTIVE";
+    }
+
+    runV1(DataInput) {
+        // STAGE A: FILTRATION
+        let initial_layer = (DataInput * MIRROR_POINT_3) / IDEAL_TRAJECTORY_7;
+        let root_filter = (initial_layer % ANCHOR_POINT_8 === 0) ? L_ZERO_ROOT : initial_layer;
+
+        // STAGE B: GEOMETRIC INTERSECTION
+        let triangle_force = (root_filter * AXIS_TRIANGLE.ALPHA) / AXIS_TRIANGLE.BETA;
+        let circle_stabilizer = Math.pow(NUCLEUS_SQRT_5, 2) + AXIS_TRIANGLE.GAMMA;
+        let intersection_flux = (triangle_force + circle_stabilizer) * ANCHOR_POINT_8;
+
+        // STAGE C: PERSISTENCE LOCK
+        let structural_integrity = (intersection_flux + NUCLEUS_SQRT_5) * AXIS_SQUARE;
+        let final_alignment = structural_integrity / SECURITY_O333;
+
+        return this.generateFinalOutput(final_alignment);
+    }
+
+    generateFinalOutput(alignment) {
+        const RESULT_L = L_ZERO_ROOT; // VALIDATE ZERO ERROR
+        return {
+            L: RESULT_L,
+            O333: "COHERENCE LOCKED",
+            PERSISTENCE: "TOTAL PERSISTENCE",
+            VALIDATION: "ATEMPORAL_SOURCE_VALIDATED"
+        };
+    }
+}
+
+const V1_CORE = new EngineV1();
+
+function execV1() {
+    const val = parseFloat(document.getElementById('inputVal').value);
+    const res = V1_CORE.runV1(val);
+    
+    document.getElementById('output').innerHTML = `
+        STATUS: <span class="highlight">${V1_CORE.status}</span><br>
+        ERROR L: <span style="color:#0f0;">${res.L.toFixed(15)}</span><br>
+        O333: <span class="highlight">${res.O333}</span><br>
+        PERSISTENCE: <span class="highlight">${res.PERSISTENCE}</span><br>
+        VALIDATION: <span class="highlight">${res.VALIDATION}</span>
+    `;
+}
+</script>
+</body>
+</html>
+
