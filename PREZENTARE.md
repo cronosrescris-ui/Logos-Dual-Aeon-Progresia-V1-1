@@ -7,7 +7,7 @@
 
 ## Descriere completă
 
-Prezentare interactivă HTML a progresiei Aeon din constelația Logos Dual, în două pagini (`index.html`, `index_1.html`), fără dependențe de instalat. Conținutul existent este păstrat integral, fără ștergeri.
+Prezentare interactivă HTML a progresiei Aeon din constelația Logos Dual, într-o pagină (`index.html`), fără dependențe de instalat. Conținutul existent este păstrat integral, fără ștergeri.
 
 ## Rulare
 
